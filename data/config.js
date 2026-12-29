@@ -7,11 +7,11 @@
 
 // Nama rumah sakit pada project LAN. Ganti jika ingin menyebut namanya,
 // contoh: "RS Contoh Sehat".
-const hospitalName = "a hospital";
+const hospitalName = "Siloam Hospital Mampang";
 
 window.CONFIG = {
   // Teks brand di pojok kiri atas navbar
-  brand: "Portfolio",
+  brand: "My Portfolio",
 
   // Menu navbar. `id` harus sama dengan id section di halaman.
   nav: [
@@ -167,19 +167,19 @@ window.CONFIG = {
       title: "CCNP Enterprise: Core Networking",
       issuer: "Cisco Networking Academy",
       imageUrl: "",
-      fileUrl: "",
+      fileUrl: "https://drive.google.com/file/d/1XhwgwH6yhFTuU6aP8Juq7vKHtneX2G6y/view?usp=sharing",
     },
     {
       title: "Cybersecurity Essentials",
       issuer: "Cisco Networking Academy",
       imageUrl: "",
-      fileUrl: "",
+      fileUrl: "https://drive.google.com/file/d/18xK-MjkmkHSe-vDicbIJFVzWGZWAPxRI/view?usp=sharing",
     },
     {
       title: "Introduction to Cybersecurity",
       issuer: "Cisco Networking Academy",
       imageUrl: "",
-      fileUrl: "",
+      fileUrl: "https://drive.google.com/file/d/1zYvDnMdazdoZBAubd4YRBgd23PCJIxrR/view?usp=sharing",
     },
   ],
 
