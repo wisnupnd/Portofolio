@@ -24,7 +24,7 @@ const header = `<header class="sticky top-0 z-40 border-b border-border bg-backg
 
 const placeholder = `<div class="flex size-full flex-col items-center justify-center gap-3 text-muted-foreground">${icon("user-round", "size-12 opacity-40")}<span class="font-mono text-3xl font-medium tracking-widest text-foreground/70">${esc(C.initials)}</span></div>`;
 
-const top = `<section class="grid items-center gap-10 pb-8 pt-10 sm:pt-16 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-16"><div class="min-w-0">
+const heroHtml = `<section class="grid items-center gap-10 pb-8 pt-10 sm:pt-16 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-16"><div class="min-w-0">
 <p class="inline-flex max-w-full items-center gap-2 rounded-full border border-success/40 bg-success/10 px-3 py-1.5 font-mono text-xs text-success"><span class="size-1.5 shrink-0 rounded-full bg-success" aria-hidden="true"></span><span class="min-w-0">${esc(hero.status)}</span></p>
 <h1 class="mt-5 text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">${esc(hero.name)}</h1>
 <p class="mt-3 font-mono text-base text-primary sm:text-lg">${esc(hero.role)}</p>
@@ -73,7 +73,7 @@ const dialog = `<dialog id="lightbox" aria-labelledby="lightbox-title" class="fi
 <img id="lightbox-img" alt="" class="min-h-0 w-full flex-1 rounded-lg bg-frame object-contain"></dialog>`;
 
 document.getElementById("top").innerHTML = header +
-  `<main class="mx-auto max-w-6xl px-4 sm:px-6">${top}
+  `<main class="mx-auto max-w-6xl px-4 sm:px-6">${heroHtml}
 ${section("about", "About", about.title, aboutHtml)}
 ${section("experience", "Experience", C.experienceTitle, jobs)}
 ${section("achievements", "Featured Projects", C.achievementsTitle, projects)}
