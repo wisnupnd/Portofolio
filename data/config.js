@@ -42,7 +42,7 @@ window.CONFIG = {
   stats: [
     { value: "1 Year", label: "IT Support Experience" },
     { value: "3 Certificates", label: "Cisco Networking Academy" },
-    { value: "4 Roles", label: "Internships, Freelance & Project-Based" },
+    { value: "4 Roles", label: "Internships, Freelance & Project-Base" },
     { value: "300+", label: "Monthly Email Distribution" },
   ],
 
